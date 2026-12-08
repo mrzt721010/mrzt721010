@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://mrzt721010.dev">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://discord.gg/highcombo">Discord</a>
+  <a href="https://discord.com/users/963860286304055377">Discord</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/mrzt721010?tab=repositories">Repositories</a>
 </p>
