@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/contributions.yml'
+      - 'scripts/contribution-card.mjs'
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,24 +36,13 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           ref: main
-      - name: Preserve proportions when the calendar is resized
+      - name: Build calendar with native SVG labels
         run: |
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          path = Path("assets/contributions.svg")
-          svg = path.read_text()
-          root = re.search(r"<svg\b[^>]*>", svg).group()
-          if "viewBox=" not in root:
-              width = re.search(r'width="([0-9.]+)"', root).group(1)
-              height = re.search(r'height="([0-9.]+)"', root).group(1)
-              svg = svg.replace(root, root[:-1] + f' viewBox="0 0 {width} {height}">', 1)
-              path.write_text(svg)
-          PY
+          node scripts/contribution-card.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions.svg
+          git add assets/contributions-card.svg
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Keep contribution calendar responsive"
+          git commit -m "Update contribution calendar with native SVG labels"
           git pull --rebase origin main
           git push
