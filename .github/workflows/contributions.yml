@@ -29,8 +29,6 @@ jobs:
           plugins_errors_fatal: yes
           retries: 1
           extras_css: |
-            @media (prefers-color-scheme: dark) {
-              svg { color: #b1bac4; }
-              h2, h3 { color: #c9d1d9; }
-              path[fill="#ebedf0"] { fill: #21262d; }
-            }
+            svg { color: #b1bac4; background: #0d1117; }
+            h2, h3 { color: #c9d1d9; }
+            path[fill="#ebedf0"] { fill: #21262d; }
