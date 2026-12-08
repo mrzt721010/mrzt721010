@@ -1,0 +1,30 @@
+name: Contribution calendar
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contributions.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: contribution-calendar
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Render isometric contribution calendar
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: mrzt721010
+          filename: assets/contributions.svg
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          config_timezone: Asia/Tehran
+          config_animations: no
+          plugins_errors_fatal: yes
+          config_presets: dark
