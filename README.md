@@ -18,6 +18,10 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/contributions.svg" width="480" alt="Isometric calendar of mrzt721010's GitHub contributions over the past year" />
+</p>
+
 <h3 align="center">Languages &amp; Tools</h3>
 
 <p align="center">
