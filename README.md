@@ -1,34 +1,55 @@
-<h1 align="center">
-_MRZT721010_
-</h2> 
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="MRZT721010 — Code. Geometry. Possibility." />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/mrzt721010?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-151b2d?style=for-the-badge&amp;logo=github&amp;logoColor=8fe5dc" alt="Explore repositories" /></a>
+  <a href="https://discord.gg/highcombo"><img src="https://img.shields.io/badge/Let's_connect-151b2d?style=for-the-badge&amp;logo=discord&amp;logoColor=b3a5f2" alt="Connect on Discord" /></a>
+</p>
 
-[![mrzt721010 GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrzt721010&show_icons=true&title_color=fff&bg_color=000&icon_color=fff&border_radius=20&hide_border=true&text_color=ff3030)](https://github.com/mrzt721010)
+<h1 align="center">Hey, I'm MRZT721010.</h1>
 
- [![mrzt721010 Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrzt721010&layout=compact&show_icons=true&title_color=FFF&bg_color=000&icon_color=FFF&border_radius=10&hide_border=true&text_color=00CF91)](https://github.com/mrzt721010)
-  
-  
-  ## Technologies and Tools I use:
+<p align="center">
+  A space for code, geometry, and the things I build along the way.<br />
+  Working in <b>Trek Company's geometry division</b>.
+</p>
 
-[<img src='https://i.giphy.com/media/LMt9638dO8dftAjtco/100.webp' width='40' height='40' />](https://python.org/)
-[<img src='https://i.giphy.com/media/ln7z2eWriiQAllfVcn/200.webp' width='40' height='40' />](https://nodejs.org/)
-[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg' width='40' height='40' />](https://www.php.net/)
-[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg' width='40' height='40' />](https://docs.microsoft.com/en-us/dotnet/csharp/)
-<img src='https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1822px-ISO_C%2B%2B_Logo.svg.png' width='40' height='40' />
-[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg' width='40' height='40' />](https://git-scm.com/)
-[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg' width='40' height='40' />](https://marketplace.visualstudio.com/items?itemName=i007c.00-team-theme)
-[<img src='https://seeklogo.com/images/I/intellij-idea-logo-F0395EF783-seeklogo.com.png' width='40' height='40' />](https://www.jetbrains.com/idea/)
-[<img src='https://www.vectorlogo.zone/logos/java/java-icon.svg' width='40' height='40' />](https://java.com/)
-[<img src='https://iili.io/HX1PWOP.png' width='40' height='40' />](https://www.unrealengine.com/)
+<br />
 
+### 01 / Toolbox
 
-</div>
+Languages and tools I work with.
 
-## 🔭 I'm currently working in:
+| Languages & runtime | Development & creation |
+| :--- | :--- |
+| **Python** · **Node.js** · **PHP** | **Git** · **VS Code** |
+| **C#** · **C++** · **Java** | **IntelliJ IDEA** · **Unreal Engine** |
 
-- Trek Company's geometry division 🤫
+<br />
 
-### 🤝 Connect with me:
+### 02 / Activity, in another dimension
 
-[![Discord](https://img.shields.io/badge/-Discord-7289da?style=flat&logo=Discord&logoColor=FFFFFF&labelColor=2c2f33)](https://discord.gg/highcombo)
+My GitHub contributions, rendered as a three-dimensional skyline.
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Three-dimensional visualization of mrzt721010's GitHub contributions" />
+</p>
+
+<details>
+  <summary>A different perspective — animated contribution seasons</summary>
+  <br />
+  <img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="Animated seasonal view of mrzt721010's GitHub contribution calendar" />
+</details>
+
+<br />
+
+### 03 / Let's connect
+
+Find me on [Discord](https://discord.gg/highcombo), or explore my [repositories](https://github.com/mrzt721010?tab=repositories).
+
+---
+
+<p align="center">
+  <sub>Code. Geometry. Possibility.</sub><br />
+  <sub>3D contribution artwork powered by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>.</sub>
+</p>
