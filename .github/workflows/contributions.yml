@@ -9,7 +9,7 @@ permissions:
   contents: write
 concurrency:
   group: contribution-calendar
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   render:
     runs-on: ubuntu-latest
