@@ -1,7 +1,7 @@
 <h1 align="center">_MRZT721010_</h1>
 
 <p align="center">
-  <a href="https://mrzt721010.xyz">Website</a>
+  <a href="https://mrzt721010.dev">Website</a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/highcombo">Discord</a>
   &nbsp;·&nbsp;
