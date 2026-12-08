@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/profile-3d.yml'
+      - 'scripts/profile-mono.mjs'
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,6 +22,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Render monochrome calendar without charts
+        run: node scripts/profile-mono.mjs
       - name: Save generated artwork
         run: |
           git config user.name "github-actions[bot]"
