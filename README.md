@@ -1,30 +1,34 @@
-# MRZT721010
+<h1 align="center">
+_MRZT721010_
+</h2> 
 
-Software development · Geometry
+<div align="center">
 
-Working in **Trek Company's geometry division**.
+[![mrzt721010 GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrzt721010&show_icons=true&title_color=fff&bg_color=000&icon_color=fff&border_radius=20&hide_border=true&text_color=ff3030)](https://github.com/mrzt721010)
 
-[Website](https://mrzt721010.xyz) · [Discord](https://discord.gg/highcombo) · [Repositories](https://github.com/mrzt721010?tab=repositories)
+ [![mrzt721010 Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrzt721010&layout=compact&show_icons=true&title_color=FFF&bg_color=000&icon_color=FFF&border_radius=10&hide_border=true&text_color=00CF91)](https://github.com/mrzt721010)
+  
+  
+  ## Technologies and Tools I use:
 
-### Projects
+[<img src='https://i.giphy.com/media/LMt9638dO8dftAjtco/100.webp' width='40' height='40' />](https://python.org/)
+[<img src='https://i.giphy.com/media/ln7z2eWriiQAllfVcn/200.webp' width='40' height='40' />](https://nodejs.org/)
+[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg' width='40' height='40' />](https://www.php.net/)
+[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg' width='40' height='40' />](https://docs.microsoft.com/en-us/dotnet/csharp/)
+<img src='https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1822px-ISO_C%2B%2B_Logo.svg.png' width='40' height='40' />
+[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg' width='40' height='40' />](https://git-scm.com/)
+[<img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg' width='40' height='40' />](https://marketplace.visualstudio.com/items?itemName=i007c.00-team-theme)
+[<img src='https://seeklogo.com/images/I/intellij-idea-logo-F0395EF783-seeklogo.com.png' width='40' height='40' />](https://www.jetbrains.com/idea/)
+[<img src='https://www.vectorlogo.zone/logos/java/java-icon.svg' width='40' height='40' />](https://java.com/)
+[<img src='https://iili.io/HX1PWOP.png' width='40' height='40' />](https://www.unrealengine.com/)
 
-**[Samsung Monitor Brightness Control](https://github.com/mrzt721010/Samsung-Smart-Monitor-TV-Brightness-Control)**  
-A Windows tray app for adjusting Samsung monitor and TV brightness over the local network. Python & PyQt6.
 
-**[Personal website](https://github.com/mrzt721010/MRZT721010.github.io)**  
-The source for my personal website.
+</div>
 
-### Tools
+## 🔭 I'm currently working in:
 
-Python · C# · C++ · Java · PHP · Node.js  
-Git · VS Code · IntelliJ IDEA · Unreal Engine
+- Trek Company's geometry division 🤫
 
-<details>
-<summary>Contributions in 3D</summary>
+### 🤝 Connect with me:
 
-<p>
-  <img src="./profile-3d-contrib/profile-mono.svg" width="100%" alt="GitHub contribution calendar in grayscale, rendered in 3D" />
-</p>
-
-<sub>Generated with <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a>.</sub>
-</details>
+[![Discord](https://img.shields.io/badge/-Discord-7289da?style=flat&logo=Discord&logoColor=FFFFFF&labelColor=2c2f33)](https://discord.gg/highcombo)
