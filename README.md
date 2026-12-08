@@ -1,15 +1,18 @@
-<h1 align="center">
-_MRZT721010_
-</h1> 
+<h1 align="center">_MRZT721010_</h1>
 
-<div align="center">
+<p align="center">
+  Working in <b>Trek Company's geometry division</b>.
+</p>
 
-[![mrzt721010 GitHub Stats](https://github-stats-extended.vercel.app/api?username=mrzt721010&show_icons=true&title_color=fff&bg_color=000&icon_color=fff&border_radius=20&hide_border=true&text_color=ff3030)](https://github.com/mrzt721010)
+<p align="center">
+  <a href="https://mrzt721010.xyz">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.gg/highcombo">Discord</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mrzt721010?tab=repositories">Repositories</a>
+</p>
 
- [![mrzt721010 Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrzt721010&layout=compact&show_icons=true&title_color=FFF&bg_color=000&icon_color=FFF&border_radius=10&hide_border=true&text_color=00CF91)](https://github.com/mrzt721010)
-
-
-<h3 align="center">Technologies and Tools I use</h3>
+<h3 align="center">Languages &amp; Tools</h3>
 
 <p align="center">
   <a href="https://www.python.org/"><img src="./assets/icons/python.svg" width="40" height="40" alt="Python" title="Python" /></a>
@@ -35,12 +38,12 @@ _MRZT721010_
   <a href="https://www.unrealengine.com/"><img src="./assets/icons/unrealengine.svg" width="40" height="40" alt="Unreal Engine" title="Unreal Engine" /></a>
 </p>
 
+<h3 align="center">GitHub Activity</h3>
+
+<div align="center">
+
+[![mrzt721010 GitHub Stats](https://github-stats-extended.vercel.app/api?username=mrzt721010&show_icons=true&title_color=fff&bg_color=000&icon_color=fff&border_radius=20&hide_border=true&text_color=ff3030)](https://github.com/mrzt721010)
+
+[![mrzt721010 Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrzt721010&layout=compact&show_icons=true&title_color=FFF&bg_color=000&icon_color=FFF&border_radius=10&hide_border=true&text_color=00CF91)](https://github.com/mrzt721010)
+
 </div>
-
-## 🔭 I'm currently working in:
-
-- Trek Company's geometry division 🤫
-
-### 🤝 Connect with me:
-
-[![Discord](https://img.shields.io/badge/-Discord-7289da?style=flat&logo=Discord&logoColor=FFFFFF&labelColor=2c2f33)](https://discord.gg/highcombo)
