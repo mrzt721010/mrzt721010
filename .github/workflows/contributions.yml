@@ -30,7 +30,6 @@ jobs:
           retries: 1
           extras_css: |
             svg { color: #b1bac4; }
-            svg:root { background: #0d1117; }
             h2, h3 { color: #c9d1d9; }
             path[fill="#ebedf0"] { fill: #21262d; }
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
